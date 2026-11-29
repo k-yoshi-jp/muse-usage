@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T20:19:26.468902+09:00",
+  "updated_at": "2026-11-29T23:19:34.650098+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 37,
+        "remaining_percent": 36,
         "reset_at": "2026-12-03T09:34:00+09:00"
       },
       "window5h": null
@@ -12,12 +12,12 @@
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 80,
+        "remaining_percent": 79,
         "reset_at": "2026-12-03T00:10:38+09:00"
       },
       "window5h": {
-        "remaining_percent": 35,
-        "reset_at": "2026-11-29T23:10:58+09:00"
+        "remaining_percent": 100,
+        "reset_at": "2026-11-30T04:19:37+09:00"
       }
     }
   ],
