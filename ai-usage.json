@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T17:42:51.323981+09:00",
+  "updated_at": "2026-11-30T17:43:34.903994+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
         "remaining_percent": 25,
-        "reset_at": "2026-12-03T09:34:00+09:00"
+        "reset_at": "2026-12-03T00:34:00+09:00"
       },
       "window5h": null
     },
@@ -17,16 +17,12 @@
       },
       "window5h": {
         "remaining_percent": 100,
-        "reset_at": "2026-11-30T22:43:19+09:00"
+        "reset_at": "2026-11-30T22:43:36+09:00"
       }
     }
   ],
   "unavailable": [
     "Gemini",
     "ChatGPT"
-  ],
-  "stale": true,
-  "errors": {
-    "Muse": "[Errno 2] No such file or directory: 'subscription-status'"
-  }
+  ]
 }
