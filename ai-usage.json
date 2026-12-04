@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:05:56.116004+09:00",
+  "updated_at": "2026-12-05T06:05:41.566529+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,5 +24,9 @@
   "unavailable": [
     "Gemini",
     "ChatGPT"
-  ]
+  ],
+  "stale": true,
+  "errors": {
+    "Codex": "IncompleteRead(0 bytes read, 1236 more expected)"
+  }
 }
