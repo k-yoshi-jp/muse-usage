@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:05:22.868171+09:00",
+  "updated_at": "2026-12-05T21:05:38.640253+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,5 +24,9 @@
   "unavailable": [
     "Gemini",
     "ChatGPT"
-  ]
+  ],
+  "stale": true,
+  "errors": {
+    "Codex": "Remote end closed connection without response"
+  }
 }
