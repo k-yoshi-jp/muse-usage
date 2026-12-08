@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:05:07.096613+09:00",
+  "updated_at": "2026-12-08T21:05:21.592274+09:00",
   "services": [
     {
       "name": "Muse",
@@ -12,12 +12,12 @@
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 96,
+        "remaining_percent": 95,
         "reset_at": "2026-12-10T21:01:56+09:00"
       },
       "window5h": {
-        "remaining_percent": 100,
-        "reset_at": "2026-12-08T23:05:10+09:00"
+        "remaining_percent": 93,
+        "reset_at": "2026-12-09T01:33:59+09:00"
       }
     }
   ],
