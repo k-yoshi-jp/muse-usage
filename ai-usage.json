@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T00:05:06.715945+09:00",
+  "updated_at": "2026-12-08T09:05:47.025942+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 88,
+        "remaining_percent": 87,
         "reset_at": "2026-12-10T00:34:00+09:00"
       },
       "window5h": null
@@ -16,8 +16,8 @@
         "reset_at": "2026-12-10T21:01:56+09:00"
       },
       "window5h": {
-        "remaining_percent": 95,
-        "reset_at": "2026-12-08T01:59:11+09:00"
+        "remaining_percent": 100,
+        "reset_at": "2026-12-08T14:05:50+09:00"
       }
     }
   ],
