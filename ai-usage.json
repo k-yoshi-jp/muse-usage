@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:56:26.295671+09:00",
+  "updated_at": "2026-12-11T09:05:46.221973+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 97,
-        "reset_at": "2026-12-17T09:34:00+09:00"
+        "remaining_percent": 96,
+        "reset_at": "2026-12-17T00:34:00+09:00"
       },
       "window5h": null
     },
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 77,
-        "reset_at": "2026-12-10T21:01:56+09:00"
+        "remaining_percent": 100,
+        "reset_at": "2026-12-18T09:05:50+09:00"
       },
       "window5h": {
-        "remaining_percent": 48,
-        "reset_at": "2026-12-11T00:07:56+09:00"
+        "remaining_percent": 100,
+        "reset_at": "2026-12-11T14:05:50+09:00"
       }
     },
     {
@@ -31,5 +31,9 @@
   ],
   "unavailable": [
     "ChatGPT"
-  ]
+  ],
+  "stale": true,
+  "errors": {
+    "Antigravity": "agy usage failed"
+  }
 }
