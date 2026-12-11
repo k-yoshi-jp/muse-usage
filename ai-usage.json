@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T09:05:46.221973+09:00",
+  "updated_at": "2026-12-11T21:05:35.715264+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 96,
+        "remaining_percent": 91,
         "reset_at": "2026-12-17T00:34:00+09:00"
       },
       "window5h": null
@@ -34,6 +34,7 @@
   ],
   "stale": true,
   "errors": {
+    "Codex": "Remote end closed connection without response",
     "Antigravity": "agy usage failed"
   }
 }
