@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T21:05:35.715264+09:00",
+  "updated_at": "2026-12-12T12:05:10.219155+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 91,
+        "remaining_percent": 89,
         "reset_at": "2026-12-17T00:34:00+09:00"
       },
       "window5h": null
@@ -12,29 +12,24 @@
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 100,
-        "reset_at": "2026-12-18T09:05:50+09:00"
+        "remaining_percent": 88,
+        "reset_at": "2026-12-18T20:03:23+09:00"
       },
       "window5h": {
-        "remaining_percent": 100,
-        "reset_at": "2026-12-11T14:05:50+09:00"
+        "remaining_percent": 50,
+        "reset_at": "2026-12-12T13:11:41+09:00"
       }
     },
     {
       "name": "Antigravity",
       "weekly": {
-        "remaining_percent": 100,
-        "reset_at": "2026-12-17T19:56:31+09:00"
+        "remaining_percent": 78,
+        "reset_at": "2026-12-17T20:35:28+09:00"
       },
       "window5h": null
     }
   ],
   "unavailable": [
     "ChatGPT"
-  ],
-  "stale": true,
-  "errors": {
-    "Codex": "Remote end closed connection without response",
-    "Antigravity": "agy usage failed"
-  }
+  ]
 }
