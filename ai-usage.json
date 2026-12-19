@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:03:06.156865+09:00",
+  "updated_at": "2026-12-19T19:03:06.543729+09:00",
   "services": [
     {
       "name": "Muse",
@@ -12,11 +12,11 @@
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 96,
+        "remaining_percent": 95,
         "reset_at": "2026-12-25T08:36:29+09:00"
       },
       "window5h": {
-        "remaining_percent": 99,
+        "remaining_percent": 95,
         "reset_at": "2026-12-19T21:53:27+09:00"
       }
     },
@@ -24,16 +24,12 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-26T18:03:12+09:00"
+        "reset_at": "2026-12-26T19:03:12+09:00"
       },
       "window5h": null
     }
   ],
   "unavailable": [
     "ChatGPT"
-  ],
-  "stale": true,
-  "errors": {
-    "Codex": "Remote end closed connection without response"
-  }
+  ]
 }
