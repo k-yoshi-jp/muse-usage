@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:03:06.865669+09:00",
+  "updated_at": "2026-12-20T21:03:06.496683+09:00",
   "services": [
     {
       "name": "Muse",
@@ -12,19 +12,19 @@
     {
       "name": "Codex",
       "weekly": {
-        "remaining_percent": 100,
+        "remaining_percent": 98,
         "reset_at": "2026-12-27T08:04:59+09:00"
       },
       "window5h": {
-        "remaining_percent": 100,
-        "reset_at": "2026-12-21T01:03:08+09:00"
+        "remaining_percent": 88,
+        "reset_at": "2026-12-21T01:12:25+09:00"
       }
     },
     {
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-27T20:03:13+09:00"
+        "reset_at": "2026-12-27T21:03:13+09:00"
       },
       "window5h": null
     }
