@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:03:06.386682+09:00",
+  "updated_at": "2026-12-20T13:03:06.698077+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,12 +24,16 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-27T12:03:13+09:00"
+        "reset_at": "2026-12-27T13:03:13+09:00"
       },
       "window5h": null
     }
   ],
   "unavailable": [
     "ChatGPT"
-  ]
+  ],
+  "stale": true,
+  "errors": {
+    "Codex": "Remote end closed connection without response"
+  }
 }
