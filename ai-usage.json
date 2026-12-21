@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:03:07.914027+09:00",
+  "updated_at": "2026-12-21T11:03:06.758876+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,7 +24,7 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-28T10:03:15+09:00"
+        "reset_at": "2026-12-28T11:03:13+09:00"
       },
       "window5h": null
     }
@@ -34,6 +34,6 @@
   ],
   "stale": true,
   "errors": {
-    "Codex": "IncompleteRead(1369 bytes read, 2482 more expected)"
+    "Codex": "IncompleteRead(1974 bytes read, 1877 more expected)"
   }
 }
