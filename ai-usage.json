@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T09:05:20.560959+09:00",
+  "updated_at": "2026-12-21T10:03:07.914027+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 86,
+        "remaining_percent": 85,
         "reset_at": "2026-12-24T00:34:00+09:00"
       },
       "window5h": null
@@ -24,7 +24,7 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-28T09:05:25+09:00"
+        "reset_at": "2026-12-28T10:03:15+09:00"
       },
       "window5h": null
     }
@@ -34,6 +34,6 @@
   ],
   "stale": true,
   "errors": {
-    "Codex": "Remote end closed connection without response"
+    "Codex": "IncompleteRead(1369 bytes read, 2482 more expected)"
   }
 }
