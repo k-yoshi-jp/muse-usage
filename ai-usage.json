@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:03:07.516717+09:00",
+  "updated_at": "2026-12-23T18:03:08.169159+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,7 +24,7 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-30T16:03:14+09:00"
+        "reset_at": "2026-12-30T18:03:15+09:00"
       },
       "window5h": null
     }
@@ -34,7 +34,6 @@
   ],
   "stale": true,
   "errors": {
-    "Codex": "HTTP Error 401: Unauthorized",
-    "Antigravity": "Command '['/home/hatch/.local/bin/agy', 'usage']' timed out after 60 seconds"
+    "Codex": "HTTP Error 401: Unauthorized"
   }
 }
