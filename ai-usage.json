@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:03:07.445867+09:00",
+  "updated_at": "2026-12-23T17:03:07.516717+09:00",
   "services": [
     {
       "name": "Muse",
@@ -34,6 +34,7 @@
   ],
   "stale": true,
   "errors": {
-    "Codex": "Remote end closed connection without response"
+    "Codex": "HTTP Error 401: Unauthorized",
+    "Antigravity": "Command '['/home/hatch/.local/bin/agy', 'usage']' timed out after 60 seconds"
   }
 }
