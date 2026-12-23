@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:03:07.775091+09:00",
+  "updated_at": "2026-12-24T01:03:08.224833+09:00",
   "services": [
     {
       "name": "Muse",
@@ -24,7 +24,7 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-31T00:03:15+09:00"
+        "reset_at": "2026-12-31T01:03:15+09:00"
       },
       "window5h": null
     }
@@ -34,6 +34,6 @@
   ],
   "stale": true,
   "errors": {
-    "Codex": "HTTP Error 401: Unauthorized"
+    "Codex": "Remote end closed connection without response"
   }
 }
