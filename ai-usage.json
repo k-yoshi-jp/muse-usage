@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T09:03:03.847830+09:00",
+  "updated_at": "2026-12-24T10:03:05.967642+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "remaining_percent": 73,
-        "reset_at": "2026-12-24T00:34:00+09:00"
+        "remaining_percent": 100,
+        "reset_at": "2026-12-31T00:34:00+09:00"
       },
       "window5h": null
     },
@@ -24,7 +24,7 @@
       "name": "Antigravity",
       "weekly": {
         "remaining_percent": 100,
-        "reset_at": "2026-12-31T09:03:10+09:00"
+        "reset_at": "2026-12-31T10:03:12+09:00"
       },
       "window5h": null
     }
